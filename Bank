@@ -1,0 +1,27 @@
+[Rule]
+# 1. 综合银行/券商直连规则集（包含部分中外资银行及券商）
+RULE-SET,https://jsdelivr.net
+
+# 2. 常见国内银行补充（可按需删减，更多单项规则见 blackmatrix7 仓库）
+DOMAIN-SUFFIX,icbc.com.cn,DIRECT
+DOMAIN-SUFFIX,ccb.com,DIRECT
+DOMAIN-SUFFIX,abchina.com,DIRECT
+DOMAIN-SUFFIX,abchina.com.cn,DIRECT
+DOMAIN-SUFFIX,boc.cn,DIRECT
+DOMAIN-SUFFIX,bankcomm.com,DIRECT
+DOMAIN-SUFFIX,cmbchina.com,DIRECT
+DOMAIN-SUFFIX,psbc.com,DIRECT
+DOMAIN-SUFFIX,cebbank.com,DIRECT
+DOMAIN-SUFFIX,pingan.com,DIRECT
+
+# 3. 常见港澳台及外资银行补充
+DOMAIN-SUFFIX,hsbc.com.hk,DIRECT
+DOMAIN-SUFFIX,hsbc.com,DIRECT
+DOMAIN-SUFFIX,bochk.com,DIRECT
+DOMAIN-SUFFIX,sc.com,DIRECT
+DOMAIN-SUFFIX,hangseng.com,DIRECT
+DOMAIN-SUFFIX,dbs.com,DIRECT
+DOMAIN-SUFFIX,dbs.com.hk,DIRECT
+DOMAIN-SUFFIX,ocbc.com,DIRECT
+DOMAIN-SUFFIX,citibank.com,DIRECT
+DOMAIN-SUFFIX,citi.com,DIRECT
